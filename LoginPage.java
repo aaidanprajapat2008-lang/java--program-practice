@@ -11,7 +11,10 @@ public class LoginPage extends JFrame {
     {
         loginButton.setBounds(100, 100, 10, 10);
         loginButton.setSize(100, 40);
-        loginButton.setBackground(Color.gray);
+        loginButton.setBackground(Color.O0;gray
+
+    
+    );
     }
 
     public void paint(Graphics g) {
